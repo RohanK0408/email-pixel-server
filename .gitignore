@@ -1,0 +1,4 @@
+node_modules/
+tracking.db
+*.db-shm
+*.db-wal
